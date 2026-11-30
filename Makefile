@@ -1,7 +1,7 @@
 CC := gcc
 CXX := g++
-CFLAGS := -std=c11
-CXXFLAGS := -std=c++20
+CFLAGS := -std=c11 -Wall
+CXXFLAGS := -std=c++20 -Wall
 BUILD_DIR := build
 
 .PHONY: all clean
